@@ -9,6 +9,7 @@ branch is a lightweight index — no application code lives here.
 | # | Project | Brand | Branch | Stack | Status |
 |---|---------|-------|--------|-------|--------|
 | 01 | Digital Marketing Agency | **Pluto** | [`pluto`](https://github.com/masterdishaun/portfolio/tree/pluto) | Next.js 16 · TypeScript · Tailwind v4 | Shipped |
+| 02 | UK Law Firm | **Luxton Solicitors** | [`luxton-solicitors`](https://github.com/masterdishaun/portfolio/tree/luxton-solicitors) | Next.js 16 · React 19 · TypeScript · Tailwind v4 · Framer Motion 12 | Shipped |
 
 ## How this repo is organised
 
