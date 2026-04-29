@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-serif: "DM Serif Display", Georgia, serif;
+
+  --color-primary: #1a56a8;
+  --color-primary-dark: #144785;
+  --color-primary-light: #e8f0fa;
+  --color-accent: #c9a24e;
+  --color-accent-light: #faf3e0;
+  --color-dark: #0f1520;
+  --color-muted: #5e6878;
+  --color-surface: #f7f9fc;
+  --color-border: #dce2ec;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-dark);
+  background: #ffffff;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+.reveal-delay-4 { transition-delay: 0.4s; }
+
+.line-accent {
+  width: 0;
+  height: 3px;
+  background: var(--color-primary);
+  transition: width 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal.visible .line-accent {
+  width: 48px;
+}
+
+.glass-nav {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-sm font-semibold text-white tracking-wide uppercase transition-all duration-300;
+}
+.btn-primary:hover {
+  @apply -translate-y-0.5 shadow-lg shadow-primary/25;
+  background: var(--color-primary-dark);
+}
+
+.btn-outline {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl border-2 border-primary px-7 py-3.5 text-sm font-semibold text-primary tracking-wide uppercase transition-all duration-300;
+}
+.btn-outline:hover {
+  @apply -translate-y-0.5 bg-primary text-white;
+}
+
+.card-lift {
+  @apply transition-all duration-500;
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+.card-lift:hover {
+  @apply -translate-y-2 shadow-xl;
+}
